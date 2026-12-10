@@ -1,1 +1,1 @@
-smsplus-gx https://github.com/libretro/smsplus-gx/archive/3844b46caa926b6494987b97da63092818c4ddef.tar.gz
+smsplus-gx https://github.com/libretro/smsplus-gx/archive/ebb3fe198834b655162aed6a58cba270ff3de508.tar.gz
